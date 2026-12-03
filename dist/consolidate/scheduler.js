@@ -29,4 +29,3 @@ export function startConsolidateInterval(tick, intervalMs = DEFAULT_CONSOLIDATE_
     timer.unref?.();
     return () => clearInterval(timer);
 }
-//# sourceMappingURL=scheduler.js.map

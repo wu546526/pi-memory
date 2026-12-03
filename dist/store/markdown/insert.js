@@ -21,4 +21,3 @@ export function insertEntryIntoMarkdown(content, entry) {
     const next = [...lines.slice(0, insertAt), line, ...lines.slice(insertAt)];
     return `${next.join("\n").trimEnd()}\n`;
 }
-//# sourceMappingURL=insert.js.map

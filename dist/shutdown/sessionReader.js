@@ -28,4 +28,3 @@ export async function readLatestCompactionSummary(sessionFile) {
         return null;
     return { compactionId: compaction.id, summary: compaction.summary };
 }
-//# sourceMappingURL=sessionReader.js.map

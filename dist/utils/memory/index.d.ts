@@ -8,4 +8,3 @@ export declare function entryDedupeKey(entry: {
 export declare function stripPrivateMemory(text: string): string;
 /** Strip private memory tags from user message text blocks before compaction or drain. */
 export declare function stripPrivateMemoryFromMessages(messages: AgentMessage[]): AgentMessage[];
-//# sourceMappingURL=index.d.ts.map

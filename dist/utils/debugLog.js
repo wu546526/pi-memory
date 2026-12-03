@@ -11,4 +11,3 @@ export function debugMemory(scope, message, fields, env = process.env) {
         : "";
     console.error(theme.dim(`[${scope}] ${message}${suffix}`));
 }
-//# sourceMappingURL=debugLog.js.map

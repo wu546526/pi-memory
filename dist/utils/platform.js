@@ -15,4 +15,3 @@ export function isMacOS() {
 export function isUnixLike() {
     return !isWindows();
 }
-//# sourceMappingURL=platform.js.map

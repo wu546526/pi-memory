@@ -38,4 +38,3 @@ ${DUAL_PURPOSE_SUMMARY_TEMPLATE}
 ${conversationText}
 </conversation>`;
 }
-//# sourceMappingURL=summaryPrompt.js.map

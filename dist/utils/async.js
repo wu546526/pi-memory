@@ -22,4 +22,3 @@ export function mergeAbortSignals(timeoutMs, userSignal) {
 export function preflightAbortSignal(budgetMs, userSignal) {
     return mergeAbortSignals(budgetMs, userSignal);
 }
-//# sourceMappingURL=async.js.map

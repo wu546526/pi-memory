@@ -12,4 +12,3 @@ export function parseMemoryStatusArgs(args) {
         return "collapse";
     return "toggle";
 }
-//# sourceMappingURL=parseMemoryStatusArgs.js.map

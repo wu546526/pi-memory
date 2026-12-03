@@ -8,4 +8,3 @@ export function filterCompactionDelta(entries, existing) {
 export function shouldSkipSubagentCompactionIngest(parsed, delta) {
     return parsed.length > 0 && delta.length === 0;
 }
-//# sourceMappingURL=subagentDelta.js.map

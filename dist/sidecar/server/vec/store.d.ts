@@ -18,4 +18,3 @@ export declare class VecStore {
 export declare function getVecStore(dbPath: string): VecStore;
 /** @internal test hook */
 export declare function resetVecStoreForTests(): void;
-//# sourceMappingURL=store.d.ts.map

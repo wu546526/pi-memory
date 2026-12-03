@@ -25,4 +25,3 @@ export type EpisodicPreflightResult = {
  * Fail-silent episodic preflight: QueryIntent (optional) → buildRetrievalQuery → sidecar.query → fallback.
  */
 export declare function runEpisodicPreflight(userInput: string, options: EpisodicPreflightOptions): Promise<EpisodicPreflightResult | null>;
-//# sourceMappingURL=episodic.d.ts.map

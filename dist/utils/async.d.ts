@@ -9,4 +9,3 @@ export declare function throwIfAborted(signal?: AbortSignal, message?: string): 
 export declare function mergeAbortSignals(timeoutMs: number, userSignal?: AbortSignal): AbortSignal;
 /** Preflight budget + extension cancel. Alias for {@link mergeAbortSignals}. */
 export declare function preflightAbortSignal(budgetMs: number, userSignal?: AbortSignal): AbortSignal;
-//# sourceMappingURL=async.d.ts.map

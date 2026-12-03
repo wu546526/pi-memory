@@ -21,4 +21,3 @@ export async function collectResolvedEntries(opts) {
     }
     return { content: main, entries };
 }
-//# sourceMappingURL=resolveEntries.js.map

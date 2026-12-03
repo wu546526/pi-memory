@@ -3,4 +3,3 @@ export declare function readLatestCompactionSummary(sessionFile: string): Promis
     compactionId: string;
     summary: string;
 } | null>;
-//# sourceMappingURL=sessionReader.d.ts.map

@@ -32,4 +32,3 @@ export function cleanupSocketFiles(socketPath, pidPath) {
         }
     }
 }
-//# sourceMappingURL=socket.js.map

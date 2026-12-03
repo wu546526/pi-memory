@@ -9,4 +9,3 @@ export type ConsolidateStoreAccess = {
     isConsolidating(): boolean;
     rewriteMemoryUnderLock(updateEntries: (entries: ParsedEntry[]) => Promise<ParsedEntry[]>): Promise<void>;
 };
-//# sourceMappingURL=consolidatePort.d.ts.map

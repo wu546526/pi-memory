@@ -131,4 +131,3 @@ export function printMemoryStatusRows(report, palette, logLine) {
         logLine(label, value());
     }
 }
-//# sourceMappingURL=format.js.map

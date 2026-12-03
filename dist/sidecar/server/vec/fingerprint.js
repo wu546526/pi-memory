@@ -19,4 +19,3 @@ export function computeDocumentsFingerprint(documents, embedder) {
     return hash.digest("hex");
 }
 export { getLastReindexFingerprint, setLastReindexFingerprint };
-//# sourceMappingURL=fingerprint.js.map

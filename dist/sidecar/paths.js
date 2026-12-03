@@ -20,4 +20,3 @@ export function resolveSidecarEntry() {
     }
     throw new Error("Sidecar entry not found; run `pnpm build` first");
 }
-//# sourceMappingURL=paths.js.map

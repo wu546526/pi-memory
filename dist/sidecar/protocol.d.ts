@@ -52,4 +52,3 @@ export type SidecarResponse = {
 export declare function isErrorResponse(res: SidecarResponse): res is Extract<SidecarResponse, {
     type: "error";
 }>;
-//# sourceMappingURL=protocol.d.ts.map

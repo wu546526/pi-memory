@@ -13,4 +13,3 @@ export declare const theme: {
     bad: (text: string, stream?: NodeJS.WriteStream) => string;
 };
 export declare function cliStatusPalette(): StatusPalette;
-//# sourceMappingURL=theme.d.ts.map

@@ -9,4 +9,3 @@ import { getLastReindexFingerprint, setLastReindexFingerprint } from "./schema.j
  */
 export declare function computeDocumentsFingerprint(documents: IndexDocument[], embedder: Embedder): string;
 export { getLastReindexFingerprint, setLastReindexFingerprint };
-//# sourceMappingURL=fingerprint.d.ts.map

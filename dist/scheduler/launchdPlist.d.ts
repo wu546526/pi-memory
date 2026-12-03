@@ -12,4 +12,3 @@ export type LaunchdMaintenancePlistInput = {
 export declare function shellSingleQuote(value: string): string;
 export declare function buildLaunchdMaintenanceShellCommand(input: LaunchdMaintenancePlistInput): string;
 export declare function buildLaunchdMaintenancePlist(input: LaunchdMaintenancePlistInput): string;
-//# sourceMappingURL=launchdPlist.d.ts.map

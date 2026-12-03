@@ -60,4 +60,3 @@ export function getConsolidateTemplateNames(platform = getPlatform()) {
     return [SCHEDULER_TEMPLATE_FILES.crontab];
 }
 export { LAUNCHD_LABEL, SCHEDULER_TEMPLATE_FILES, SCHTASKS_TASK_NAME, isMacOS, isWindows };
-//# sourceMappingURL=scheduler.js.map

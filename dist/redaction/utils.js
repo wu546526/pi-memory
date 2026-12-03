@@ -104,4 +104,3 @@ export function applySpans(text, spans, placeholder) {
     }
     return result;
 }
-//# sourceMappingURL=utils.js.map

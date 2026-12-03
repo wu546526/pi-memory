@@ -5,4 +5,3 @@ export type QueryContext = {
 export declare function handleQuery(requestId: string, queryText: string, ctx: QueryContext): Promise<Extract<SidecarResponse, {
     type: "result";
 }>>;
-//# sourceMappingURL=query.d.ts.map

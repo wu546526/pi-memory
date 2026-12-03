@@ -10,4 +10,3 @@ export declare class HttpRequestError extends Error {
     constructor(url: string, status: number, body: string);
 }
 export declare function postJson<T>(url: string, body: unknown, opts?: PostJsonOptions): Promise<T>;
-//# sourceMappingURL=http.d.ts.map

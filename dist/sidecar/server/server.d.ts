@@ -8,4 +8,3 @@ export type SidecarServer = {
     shutdown: () => void;
 };
 export declare function createSidecarServer(opts: SidecarServerOpts): SidecarServer;
-//# sourceMappingURL=server.d.ts.map

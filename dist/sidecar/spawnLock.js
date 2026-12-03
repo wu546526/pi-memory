@@ -55,4 +55,3 @@ export function releaseSpawnLock(socketPath) {
     }
     catch { }
 }
-//# sourceMappingURL=spawnLock.js.map

@@ -55,4 +55,3 @@ export function resetVecStoreForTests() {
         store.close();
     stores.clear();
 }
-//# sourceMappingURL=store.js.map

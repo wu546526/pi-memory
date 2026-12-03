@@ -54,4 +54,3 @@ export async function loadSessionMemoryCap(store) {
     return renderMemoryCapPrivateMemory(fallback) || null;
 }
 export { mergePrivateMemoryBlocks };
-//# sourceMappingURL=lifecycle.js.map

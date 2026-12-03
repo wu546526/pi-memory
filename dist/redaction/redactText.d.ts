@@ -7,4 +7,3 @@ export declare function redactText(text: string): RedactTextResult;
  * MemoryStore skips the write (fail-closed) instead of persisting a lone placeholder.
  */
 export declare function isEmptyAfterRedaction(content: string): boolean;
-//# sourceMappingURL=redactText.d.ts.map

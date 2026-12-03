@@ -8,4 +8,3 @@ export type CreateLlmClientOptions = {
 };
 /** Best-effort LLM client for QueryIntent / consolidate. Returns null when unavailable. */
 export declare function createLlmClient(options?: CreateLlmClientOptions): Promise<LlmClient | null>;
-//# sourceMappingURL=factory.d.ts.map

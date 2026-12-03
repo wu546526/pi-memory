@@ -111,4 +111,3 @@ async function ingestFromSummary(opts) {
     await markShutdownProcessed(opts.agentDir, opts.sessionFile);
     return appended;
 }
-//# sourceMappingURL=runDrainJob.js.map

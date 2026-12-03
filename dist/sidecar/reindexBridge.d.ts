@@ -10,4 +10,3 @@ export declare function createReindexScheduler(opts: {
     getDocuments: () => Promise<IndexDocument[]>;
     debounceMs?: number;
 }): ReindexScheduler;
-//# sourceMappingURL=reindexBridge.d.ts.map

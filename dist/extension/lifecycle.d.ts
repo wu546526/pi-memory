@@ -26,4 +26,3 @@ export declare function bootstrapConsolidate(opts: {
 }): ConsolidateBootstrapResult;
 export declare function loadSessionMemoryCap(store: MemoryStore): Promise<string | null>;
 export { mergePrivateMemoryBlocks };
-//# sourceMappingURL=lifecycle.d.ts.map

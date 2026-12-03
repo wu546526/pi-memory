@@ -43,4 +43,3 @@ export const sidecarQueryCache = new SidecarQueryCache();
 export function resetSidecarQueryCacheForTests() {
     sidecarQueryCache.resetForTests();
 }
-//# sourceMappingURL=queryCache.js.map

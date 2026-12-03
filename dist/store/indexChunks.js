@@ -75,4 +75,3 @@ export function buildIndexDocuments(entries, chunking) {
     }
     return docs;
 }
-//# sourceMappingURL=indexChunks.js.map

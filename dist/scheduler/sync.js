@@ -77,4 +77,3 @@ export async function syncMaintenanceScheduler(opts = {}) {
         return { status: "failed", reason: "launchd-sync-error", message };
     }
 }
-//# sourceMappingURL=sync.js.map

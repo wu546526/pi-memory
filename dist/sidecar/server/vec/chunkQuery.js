@@ -44,4 +44,3 @@ export async function queryChunks(db, queryText, topK) {
         relevance: distanceToRelevance(item.distance),
     }));
 }
-//# sourceMappingURL=chunkQuery.js.map

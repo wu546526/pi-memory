@@ -5,4 +5,3 @@ export type StatsContext = {
 export declare function handleStats(ctx: StatsContext): Extract<SidecarResponse, {
     type: "stats_ok";
 }>;
-//# sourceMappingURL=stats.d.ts.map

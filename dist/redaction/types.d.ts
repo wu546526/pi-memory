@@ -17,4 +17,3 @@ export type RedactTextResult = {
     /** SECRET_POLICY_VERSION at time of scan; for debug / policy drift audits. */
     policyVersion: string;
 };
-//# sourceMappingURL=types.d.ts.map

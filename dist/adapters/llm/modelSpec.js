@@ -18,4 +18,3 @@ export function isOllamaModelSpec(spec) {
     return !!spec?.trim().startsWith("ollama/");
 }
 export { DEFAULT_HELPER_MODEL_SPEC };
-//# sourceMappingURL=modelSpec.js.map

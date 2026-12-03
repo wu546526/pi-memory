@@ -23,4 +23,3 @@ export declare function mkdirOptions(): {
     recursive: true;
     mode?: number;
 };
-//# sourceMappingURL=paths.d.ts.map

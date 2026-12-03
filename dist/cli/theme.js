@@ -25,4 +25,3 @@ export function cliStatusPalette() {
         warn: theme.warn,
     };
 }
-//# sourceMappingURL=theme.js.map

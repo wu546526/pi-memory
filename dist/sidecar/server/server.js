@@ -73,4 +73,3 @@ export function createSidecarServer(opts) {
     });
     return { server, shutdown };
 }
-//# sourceMappingURL=server.js.map

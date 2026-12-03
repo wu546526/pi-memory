@@ -54,4 +54,3 @@ class SidecarManager {
         this.child = undefined;
     }
 }
-//# sourceMappingURL=sidecarManager.js.map

@@ -10,4 +10,3 @@ export function injectPrivateMemoryContext(scaffolded, userPayload, privateConte
     }
     return `${scaffolded}\n\n${ctx}`;
 }
-//# sourceMappingURL=strip.js.map

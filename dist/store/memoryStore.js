@@ -284,4 +284,3 @@ export class MemoryStore {
 export function createMemoryStore(opts) {
     return new MemoryStore(opts);
 }
-//# sourceMappingURL=memoryStore.js.map

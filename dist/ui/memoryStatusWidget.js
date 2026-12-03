@@ -36,4 +36,3 @@ export class MemoryStatusWidget {
 export function createMemoryStatusWidget(theme, state) {
     return new MemoryStatusWidget(theme, state);
 }
-//# sourceMappingURL=memoryStatusWidget.js.map

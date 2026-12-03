@@ -15,4 +15,3 @@ export const cryptoPatterns = [
         match: /\b((?:eyJ|ewogIC|ewoid)[A-Za-z0-9_-]{12,}={0,2}\.(?:eyJ|ewo)[A-Za-z0-9_-]{12,}={0,2}\.[A-Za-z0-9_-]{12,})\b/g,
     },
 ];
-//# sourceMappingURL=crypto.js.map

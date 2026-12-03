@@ -8,4 +8,3 @@ export type ResolveMemoryAgentDirOptions = {
 export declare function resolveMemoryAgentDir(options?: ResolveMemoryAgentDirOptions): string;
 /** CLI: explicit flag, then `resolveMemoryAgentDir`. */
 export declare function resolveAgentDirFromEnv(explicit?: string, env?: NodeJS.ProcessEnv): string;
-//# sourceMappingURL=agentDir.d.ts.map

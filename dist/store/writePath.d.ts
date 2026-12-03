@@ -18,4 +18,3 @@ export declare function appendOneUnlocked(deps: WritePathDeps, entry: StoreMemor
 export declare function appendIfAbsentUnlocked(deps: WritePathDeps, entry: StoreMemoryEntry): Promise<boolean>;
 export declare function appendToOverflowUnlocked(deps: WritePathDeps, entry: StoreMemoryEntry, main: string): Promise<void>;
 export declare function rewriteEntriesUnlocked(deps: WritePathDeps, entries: ParsedEntry[]): Promise<void>;
-//# sourceMappingURL=writePath.d.ts.map

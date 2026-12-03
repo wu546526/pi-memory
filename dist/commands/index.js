@@ -11,4 +11,3 @@ export function registerCommands(pi, deps) {
         handler: createMemoryStatusCommand(deps),
     });
 }
-//# sourceMappingURL=index.js.map

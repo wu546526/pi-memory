@@ -13,4 +13,3 @@ export declare class MemoryStatusWidget implements Component {
     render(width: number): string[];
 }
 export declare function createMemoryStatusWidget(theme: Theme, state: MemoryStatusWidgetState): MemoryStatusWidget;
-//# sourceMappingURL=memoryStatusWidget.d.ts.map

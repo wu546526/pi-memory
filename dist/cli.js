@@ -84,4 +84,3 @@ main().then((code) => process.exit(code), (error) => {
     log.error(error instanceof Error ? error.message : String(error));
     process.exit(1);
 });
-//# sourceMappingURL=cli.js.map

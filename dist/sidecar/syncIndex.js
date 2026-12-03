@@ -10,4 +10,3 @@ export async function syncSidecarIndex(agentDir, store) {
     sidecarQueryCache.onReindexComplete(agentDir, result.index_generation);
     return result.index_generation;
 }
-//# sourceMappingURL=syncIndex.js.map

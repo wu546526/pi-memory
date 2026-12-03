@@ -103,4 +103,3 @@ export async function reindex(socketPath, documents = []) {
     const request_id = randomUUID();
     return sidecarRequest(socketPath, { type: "reindex", request_id, documents }, { timeoutMs: SIDECAR_REINDEX_TIMEOUT_MS });
 }
-//# sourceMappingURL=client.js.map

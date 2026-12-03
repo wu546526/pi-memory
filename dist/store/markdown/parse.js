@@ -54,4 +54,3 @@ export function listOverflowPointers(content) {
 export function isKnownSection(name) {
     return MEMORY_SECTIONS.includes(name);
 }
-//# sourceMappingURL=parse.js.map

@@ -9,4 +9,3 @@ export type ShutdownQueueEntry = {
 };
 export declare function shutdownQueuePath(agentDir: string): string;
 export declare function enqueueShutdownMetadata(agentDir: string, entry: ShutdownQueueEntry): Promise<void>;
-//# sourceMappingURL=enqueue.d.ts.map

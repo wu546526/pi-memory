@@ -30,4 +30,3 @@ export type ConsolidateTemplateName = (typeof SCHEDULER_TEMPLATE_FILES)[keyof ty
 /** Template file basename shipped under templates/ for this platform. */
 export declare function getConsolidateTemplateNames(platform?: PiMemoryPlatform): ConsolidateTemplateName[];
 export { LAUNCHD_LABEL, SCHEDULER_TEMPLATE_FILES, SCHTASKS_TASK_NAME, isMacOS, isWindows };
-//# sourceMappingURL=scheduler.d.ts.map

@@ -5,4 +5,3 @@ export type RememberCommandDeps = {
     onRemembered?(): Promise<void>;
 };
 export declare function createRememberCommand(deps: RememberCommandDeps): (args: string | string[], ctx: ExtensionCommandContext) => Promise<void>;
-//# sourceMappingURL=remember.d.ts.map

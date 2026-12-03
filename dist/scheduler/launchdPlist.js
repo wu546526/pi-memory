@@ -60,4 +60,3 @@ function escapeXml(value) {
         .replace(/"/g, "&quot;")
         .replace(/'/g, "&apos;");
 }
-//# sourceMappingURL=launchdPlist.js.map

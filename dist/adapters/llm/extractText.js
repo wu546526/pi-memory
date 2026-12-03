@@ -4,4 +4,3 @@ export function extractTextFromResponse(content) {
         .map((block) => block.text ?? "")
         .join("\n");
 }
-//# sourceMappingURL=extractText.js.map

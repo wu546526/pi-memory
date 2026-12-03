@@ -10,4 +10,3 @@ declare class QueryIntentCache {
 export declare const queryIntentCache: QueryIntentCache;
 export declare function resetQueryIntentCacheForTests(): void;
 export {};
-//# sourceMappingURL=intentCache.d.ts.map

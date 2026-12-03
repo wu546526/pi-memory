@@ -9,4 +9,3 @@ export type StoreListeners = {
 };
 /** Sidecar sync + debounced consolidate-check subscriptions after Ground Truth writes. */
 export declare function createStoreListeners(isConsolidating: () => boolean): StoreListeners;
-//# sourceMappingURL=listeners.d.ts.map

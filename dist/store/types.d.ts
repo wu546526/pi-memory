@@ -34,4 +34,3 @@ export type MemoryStoreOptions = {
     defaultFallbackMaxChars?: number;
 };
 export type { IndexDocument };
-//# sourceMappingURL=types.d.ts.map

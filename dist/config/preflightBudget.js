@@ -13,4 +13,3 @@ export function resolvePreflightBudget(totalMs = DEFAULT_PREFLIGHT_BUDGET_MS) {
     };
 }
 export { DEFAULT_PREFLIGHT_BUDGET_MS } from "../constants/timing.js";
-//# sourceMappingURL=preflightBudget.js.map

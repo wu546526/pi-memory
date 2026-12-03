@@ -35,4 +35,3 @@ export declare const SIDECAR_WARMUP_QUERY_TIMEOUT_MS = 500;
 export declare const MEMORY_LOCK_RETRIES = 5;
 export declare const MEMORY_LOCK_MIN_TIMEOUT_MS = 100;
 export declare const MEMORY_LOCK_MAX_TIMEOUT_MS = 500;
-//# sourceMappingURL=timing.d.ts.map

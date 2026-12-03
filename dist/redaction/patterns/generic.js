@@ -36,4 +36,3 @@ export const genericPatterns = [
         match: /jdbc:[\w]{3,10}:[^\s"'<>,{}[\]]{10,511}[^\s"'<>,{}[\]()&]/gi,
     },
 ];
-//# sourceMappingURL=generic.js.map

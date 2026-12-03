@@ -5,4 +5,3 @@ export declare function createOllamaEmbedder(opts: {
     dim: number;
     timeoutMs: number;
 }): Embedder;
-//# sourceMappingURL=ollama.d.ts.map

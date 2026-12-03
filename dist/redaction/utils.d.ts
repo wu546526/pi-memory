@@ -26,4 +26,3 @@ export declare function collectSpans(text: string, patterns: readonly SecretPatt
 export declare function mergeSpans(spans: RedactionSpan[]): RedactionSpan[];
 /** Replace matched ranges right-to-left so earlier span indices stay valid while slicing. */
 export declare function applySpans(text: string, spans: RedactionSpan[], placeholder: string): string;
-//# sourceMappingURL=utils.d.ts.map

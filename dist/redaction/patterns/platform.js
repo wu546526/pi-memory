@@ -85,4 +85,3 @@ export const platformPatterns = [
         match: /\b(PMAK-[a-zA-Z0-9\-]{59})\b/g,
     },
 ];
-//# sourceMappingURL=platform.js.map

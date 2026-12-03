@@ -40,4 +40,3 @@ export function resolveEmbedDim(model, override) {
     return KNOWN_EMBED_DIMS[model] ?? DEFAULT_EMBED_DIM_FALLBACK;
 }
 export { KNOWN_EMBED_DIMS, DEFAULT_HASH_EMBED_DIM } from "../constants/env.js";
-//# sourceMappingURL=env.js.map

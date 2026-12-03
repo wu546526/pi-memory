@@ -15,4 +15,3 @@ export declare function createConsolidateScheduler(opts: {
 }): ConsolidateScheduler;
 /** Periodic check for the 7-day (and other time-based) consolidate conditions. */
 export declare function startConsolidateInterval(tick: () => void, intervalMs?: number): () => void;
-//# sourceMappingURL=scheduler.d.ts.map

@@ -41,4 +41,3 @@ export function stripPrivateMemoryFromMessages(messages) {
         };
     });
 }
-//# sourceMappingURL=index.js.map

@@ -12,4 +12,3 @@ export type InitMemoryWorkspaceResult = {
 export declare function initializeMemoryWorkspace(agentDir: string): Promise<InitMemoryWorkspaceResult>;
 /** Read bundled template from templates/MEMORY.md.example (postinstall / docs). */
 export declare function readMemoryTemplateExample(packageRoot: string): Promise<string>;
-//# sourceMappingURL=initWorkspace.d.ts.map

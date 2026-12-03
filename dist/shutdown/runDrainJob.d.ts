@@ -23,4 +23,3 @@ export type RunDrainShutdownQueueResult = {
     error: Error;
 };
 export declare function runDrainShutdownQueueJob(opts: RunDrainShutdownQueueOptions): Promise<RunDrainShutdownQueueResult>;
-//# sourceMappingURL=runDrainJob.d.ts.map

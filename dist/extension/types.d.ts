@@ -33,4 +33,3 @@ export type CreateMemoryRuntimeOptions = {
     ctx: ExtensionContext;
     agentDir?: string;
 };
-//# sourceMappingURL=types.d.ts.map

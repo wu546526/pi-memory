@@ -6,4 +6,3 @@ import type { ParsedEntry } from "./types.js";
  */
 export declare function splitTextByMaxChars(text: string, maxChars: number): string[];
 export declare function buildIndexDocuments(entries: ParsedEntry[], chunking: ChunkingConfig): IndexDocument[];
-//# sourceMappingURL=indexChunks.d.ts.map

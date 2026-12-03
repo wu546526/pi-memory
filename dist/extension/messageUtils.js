@@ -16,4 +16,3 @@ export function setUserMessageText(message, text) {
 export function findLastUserMessageIndex(messages) {
     return messages.findLastIndex((message) => message.role === "user");
 }
-//# sourceMappingURL=messageUtils.js.map

@@ -67,4 +67,3 @@ export function getLastReindexFingerprint(db) {
 export function setLastReindexFingerprint(db, fingerprint) {
     db.prepare("INSERT INTO meta(key, value) VALUES (?, ?) ON CONFLICT(key) DO UPDATE SET value = excluded.value").run(LAST_REINDEX_FINGERPRINT_KEY, fingerprint);
 }
-//# sourceMappingURL=schema.js.map

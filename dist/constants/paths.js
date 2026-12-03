@@ -25,4 +25,3 @@ export const SCHEDULER_TEMPLATE_FILES = {
     windowsCmd: "consolidate.cmd.example",
     windowsSchtasks: "schtasks.example.txt",
 };
-//# sourceMappingURL=paths.js.map

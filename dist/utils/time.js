@@ -39,4 +39,3 @@ export function daysSince(from, to) {
 export function remainingMs(deadlineMs, atMs = nowMs()) {
     return Math.max(0, deadlineMs - atMs);
 }
-//# sourceMappingURL=time.js.map

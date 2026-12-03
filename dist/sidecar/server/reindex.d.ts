@@ -5,4 +5,3 @@ export type ReindexContext = {
 export declare function handleReindex(requestId: string, ctx: ReindexContext, documents?: IndexDocument[]): Promise<Extract<SidecarResponse, {
     type: "reindex_ok";
 }>>;
-//# sourceMappingURL=reindex.d.ts.map

@@ -6,4 +6,3 @@ export declare function shutdownProcessedPath(agentDir: string): string;
 export declare function readShutdownProcessedState(agentDir: string): Promise<ShutdownProcessedState>;
 export declare function markShutdownProcessed(agentDir: string, sessionFile: string): Promise<void>;
 export declare function isShutdownProcessed(state: ShutdownProcessedState, sessionFile: string): boolean;
-//# sourceMappingURL=processed.d.ts.map

@@ -12,4 +12,3 @@ export type LaunchdSyncResult = {
     removedLegacy: string[];
 };
 export declare function syncLaunchdMaintenanceJob(input: LaunchdMaintenancePlistInput): Promise<LaunchdSyncResult>;
-//# sourceMappingURL=launchd.d.ts.map

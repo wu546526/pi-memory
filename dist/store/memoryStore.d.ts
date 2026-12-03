@@ -53,4 +53,3 @@ export declare class MemoryStore implements ConsolidateStoreAccess {
     private readCompactionState;
 }
 export declare function createMemoryStore(opts: MemoryStoreOptions): MemoryStore;
-//# sourceMappingURL=memoryStore.d.ts.map

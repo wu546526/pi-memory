@@ -41,4 +41,3 @@ export function getEmbedder() {
 export function resetEmbedderForTests() {
     cachedEmbedder = undefined;
 }
-//# sourceMappingURL=factory.js.map

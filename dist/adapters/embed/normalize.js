@@ -12,4 +12,3 @@ export function assertEmbeddingDim(embedding, expectedDim, label) {
         throw new Error(`${label} dimension mismatch: expected ${expectedDim}, got ${embedding.length}`);
     }
 }
-//# sourceMappingURL=normalize.js.map

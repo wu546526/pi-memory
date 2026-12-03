@@ -29,4 +29,3 @@ export function isEmptyAfterRedaction(content) {
     }
     return trimmed === REDACTED_PLACEHOLDER;
 }
-//# sourceMappingURL=redactText.js.map

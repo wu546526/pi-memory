@@ -38,4 +38,3 @@ export async function reindexChunks(db, documents) {
     });
     return sync(documents, embeddings);
 }
-//# sourceMappingURL=chunkReindex.js.map

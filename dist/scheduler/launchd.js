@@ -67,4 +67,3 @@ export async function syncLaunchdMaintenanceJob(input) {
     await launchctlBootstrap(plistPath);
     return { label, plistPath, changed: true, bootstrapped: true, removedLegacy };
 }
-//# sourceMappingURL=launchd.js.map

@@ -25,4 +25,3 @@ export declare function readPiMemoryEnv(env?: NodeJS.ProcessEnv): PiMemoryEnv;
 export declare function resolveEmbedDim(model: string, override?: number): number;
 export type { EmbedderProvider } from "../constants/env.js";
 export { KNOWN_EMBED_DIMS, DEFAULT_HASH_EMBED_DIM } from "../constants/env.js";
-//# sourceMappingURL=env.d.ts.map

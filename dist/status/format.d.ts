@@ -5,4 +5,3 @@ export declare function formatMemoryStatusSummary(report: MemoryStatusReport, pa
 export declare function formatMemoryStatusLines(report: MemoryStatusReport, palette?: StatusPalette): string[];
 export declare function formatMemoryStatusTuiLines(report: MemoryStatusReport, palette: StatusPalette, theme: Theme): string[];
 export declare function printMemoryStatusRows(report: MemoryStatusReport, palette: StatusPalette, logLine: (label: string, value: string) => void): void;
-//# sourceMappingURL=format.d.ts.map

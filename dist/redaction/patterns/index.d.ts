@@ -14,4 +14,3 @@ export type { SecretMatchSpan, SecretPattern, SecretPatternMatcher } from "./typ
 import type { SecretPattern } from "./types.js";
 /** Order matters for overlap debug ids only; mergeSpans handles cross-rule overlaps regardless. */
 export declare const SECRET_PATTERNS: readonly SecretPattern[];
-//# sourceMappingURL=index.d.ts.map

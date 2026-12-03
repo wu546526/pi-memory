@@ -2,4 +2,3 @@ export { parseMemoryExport, hasMemoryExportSection } from "./parseMemoryExport.j
 export { buildCompactionSummaryPrompt, DUAL_PURPOSE_SUMMARY_TEMPLATE } from "./summaryPrompt.js";
 export { runDualPurposeCompactionSummary } from "./runSummary.js";
 export { registerCompactHandlers } from "./register.js";
-//# sourceMappingURL=index.js.map

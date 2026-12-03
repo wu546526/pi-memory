@@ -19,4 +19,3 @@ export declare function epochTimestamp(): string;
 export declare function daysSince(from: TimeInput, to?: TimeInput): number;
 /** Milliseconds left until `deadlineMs` (default clock: now). */
 export declare function remainingMs(deadlineMs: number, atMs?: number): number;
-//# sourceMappingURL=time.d.ts.map

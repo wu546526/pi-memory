@@ -13,4 +13,3 @@ export const DEFAULT_FALLBACK_MAX_CHARS = 8_000;
 /** Consolidate triggers (OR). */
 export const CONSOLIDATE_OVERFLOW_FILE_THRESHOLD = 12;
 export const CONSOLIDATE_GC_INTERVAL_DAYS = 7;
-//# sourceMappingURL=memory.js.map

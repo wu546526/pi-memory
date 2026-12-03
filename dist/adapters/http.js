@@ -28,4 +28,3 @@ export async function postJson(url, body, opts = {}) {
     }
     return JSON.parse(text);
 }
-//# sourceMappingURL=http.js.map

@@ -16,4 +16,3 @@ export function getAgentPaths(agentDir, memoryFileName = DEFAULT_MEMORY_FILE) {
 export function isAutoOverflowFile(name) {
     return name.startsWith(AUTO_FILE_PREFIX) && name.endsWith(".md");
 }
-//# sourceMappingURL=paths.js.map

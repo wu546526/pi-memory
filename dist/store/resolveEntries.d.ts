@@ -9,4 +9,3 @@ export type CollectResolvedEntriesOpts = {
 };
 /** Read main MEMORY.md plus overflow / orphan auto files into a single entry list. */
 export declare function collectResolvedEntries(opts: CollectResolvedEntriesOpts): Promise<ResolvedMemory>;
-//# sourceMappingURL=resolveEntries.d.ts.map

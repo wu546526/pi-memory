@@ -23,4 +23,3 @@ export declare function listDir(dirPath: string): Promise<string[]>;
 export declare function removeFile(filePath: string): Promise<void>;
 /** Ensure file exists (empty) for lockfile targets. */
 export declare function ensureFile(filePath: string): Promise<void>;
-//# sourceMappingURL=fs.d.ts.map

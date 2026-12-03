@@ -15,4 +15,3 @@ export function handleStats(ctx) {
             : {}),
     };
 }
-//# sourceMappingURL=stats.js.map

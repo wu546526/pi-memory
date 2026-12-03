@@ -11,4 +11,3 @@ export function countLines(content) {
         return 0;
     return content.split("\n").length;
 }
-//# sourceMappingURL=format.js.map

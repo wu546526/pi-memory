@@ -25,4 +25,3 @@ export async function markShutdownProcessed(agentDir, sessionFile) {
 export function isShutdownProcessed(state, sessionFile) {
     return state.processed.includes(sessionFile);
 }
-//# sourceMappingURL=processed.js.map

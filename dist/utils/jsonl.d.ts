@@ -6,4 +6,3 @@ export declare class JsonlFramer {
 }
 export declare function serializeJsonlFrame(value: unknown): string;
 export declare function parseJsonlLine<T>(line: string): T;
-//# sourceMappingURL=jsonl.d.ts.map

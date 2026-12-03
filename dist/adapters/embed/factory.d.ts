@@ -4,4 +4,3 @@ export declare function getEmbedder(): Embedder;
 /** @internal test hook */
 export declare function resetEmbedderForTests(): void;
 export type { Embedder } from "./types.js";
-//# sourceMappingURL=factory.d.ts.map

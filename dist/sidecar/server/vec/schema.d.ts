@@ -20,4 +20,3 @@ export declare function writeEmbeddingMeta(db: VecDatabase, embedder: Embedder):
 export declare function getLastReindexFingerprint(db: VecDatabase): string | null;
 export declare function setLastReindexFingerprint(db: VecDatabase, fingerprint: string): void;
 export {};
-//# sourceMappingURL=schema.d.ts.map

@@ -7,4 +7,3 @@ export type CompactHandlerDeps = {
     onCompactionIngested?(): Promise<void>;
 };
 export declare function registerCompactHandlers(pi: ExtensionAPI, deps: CompactHandlerDeps): void;
-//# sourceMappingURL=register.d.ts.map

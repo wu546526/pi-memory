@@ -22,4 +22,3 @@ export declare const SCHEDULER_TEMPLATE_FILES: {
     readonly windowsCmd: "consolidate.cmd.example";
     readonly windowsSchtasks: "schtasks.example.txt";
 };
-//# sourceMappingURL=paths.d.ts.map

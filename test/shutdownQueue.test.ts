@@ -33,4 +33,18 @@ describe("shutdown queue", () => {
     const line = raw.trim().split("\n").at(-1)!;
     expect(parseJsonlLine<ShutdownQueueEntry>(line)).toEqual(entry);
   });
+
+  it("rejects entries without sessionFile (dead-row defense)", async () => {
+    tmpDir = mkdtempSync(join(tmpdir(), "pi-memory-shutdown-"));
+    const dead: ShutdownQueueEntry = {
+      sessionFile: "",
+      parentSession: "/tmp/parent.jsonl",
+      reason: "quit",
+      isSubagent: true,
+      enqueuedAt: "2026-12-04T00:00:00.000Z",
+    };
+
+    await enqueueShutdownMetadata(tmpDir, dead);
+    await expect(readFile(shutdownQueuePath(tmpDir), "utf8")).rejects.toThrow();
+  });
 });

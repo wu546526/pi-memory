@@ -24,4 +24,3 @@ export function canConnect(socketPath) {
         });
     });
 }
-//# sourceMappingURL=utils.js.map

@@ -7,4 +7,3 @@ export declare function renderSidecarPrivateMemory(query: string, results: Memor
 export declare function renderFallbackPrivateMemory(fallbackText: string): string;
 export declare function renderMemoryCapPrivateMemory(memoryCap: string): string;
 export declare function mergePrivateMemoryBlocks(...blocks: Array<string | null | undefined>): string;
-//# sourceMappingURL=render.d.ts.map

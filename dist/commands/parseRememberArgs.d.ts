@@ -7,4 +7,3 @@ export type ParsedRememberArgs = {
 };
 /** Parse `/remember [section]? content`. Default section: Findings. */
 export declare function parseRememberArgs(raw: string | string[]): ParsedRememberArgs;
-//# sourceMappingURL=parseRememberArgs.d.ts.map

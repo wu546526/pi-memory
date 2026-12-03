@@ -22,4 +22,3 @@ export function loadEnv(cwd = process.cwd()) {
         config({ path, override: false, quiet: true });
     }
 }
-//# sourceMappingURL=loadEnv.js.map

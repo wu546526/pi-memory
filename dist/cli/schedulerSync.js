@@ -24,4 +24,3 @@ export async function runSchedulerSyncCommand(agentDir, log) {
     log.line("plist", result.plistPath);
     return 0;
 }
-//# sourceMappingURL=schedulerSync.js.map

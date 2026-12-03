@@ -16,4 +16,3 @@ export type SecretPattern = {
     keywords?: string[];
     match: SecretPatternMatcher;
 };
-//# sourceMappingURL=types.d.ts.map

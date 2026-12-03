@@ -5,4 +5,3 @@ export { createOpenAICompatLlmClient, openaiCompatHealthCheck } from "./openai-c
 export { createPiLlmClient } from "./pi-ai.js";
 export { createStandaloneLlmClient } from "./standalone.js";
 export type { LlmClient, OllamaLlmConfig, OpenAICompatLlmConfig } from "./types.js";
-//# sourceMappingURL=index.d.ts.map

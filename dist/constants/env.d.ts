@@ -45,4 +45,3 @@ export declare const DEFAULT_EMBED_DIM_FALLBACK = 1536;
 /** Known embedding dimensions; override with PI_MEMORY_EMBED_DIM if needed. */
 export declare const KNOWN_EMBED_DIMS: Record<string, number>;
 export declare const DEFAULT_HASH_EMBED_DIM = 768;
-//# sourceMappingURL=env.d.ts.map

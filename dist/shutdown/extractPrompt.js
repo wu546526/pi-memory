@@ -26,4 +26,3 @@ export function wrapShutdownExportMarkdown(body) {
         return trimmed;
     return `## Memory Export\n${trimmed}`;
 }
-//# sourceMappingURL=extractPrompt.js.map

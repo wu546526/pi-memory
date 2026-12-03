@@ -23,4 +23,3 @@ export function serializeJsonlFrame(value) {
 export function parseJsonlLine(line) {
     return JSON.parse(line);
 }
-//# sourceMappingURL=jsonl.js.map

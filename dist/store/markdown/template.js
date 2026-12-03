@@ -19,4 +19,3 @@ export function defaultMemoryTemplate() {
 
 ${sections}`;
 }
-//# sourceMappingURL=template.js.map

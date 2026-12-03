@@ -27,4 +27,3 @@ export async function runInitCommand(agentDir, log) {
     }
     return 0;
 }
-//# sourceMappingURL=init.js.map

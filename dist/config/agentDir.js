@@ -18,4 +18,3 @@ export function resolveAgentDirFromEnv(explicit, env = process.env) {
         return expandHomePath(fromArg);
     return resolveMemoryAgentDir({ env });
 }
-//# sourceMappingURL=agentDir.js.map

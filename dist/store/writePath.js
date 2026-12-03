@@ -121,4 +121,3 @@ export async function rewriteEntriesUnlocked(deps, entries) {
     const autoFiles = await deps.backend.listAutoFiles(deps.agentDir);
     await Promise.all(autoFiles.map((fileName) => deps.backend.deleteAutoFile(deps.backend.autoFilePath(deps.agentDir, fileName))));
 }
-//# sourceMappingURL=writePath.js.map

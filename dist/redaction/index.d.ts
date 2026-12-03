@@ -2,4 +2,3 @@ export { REDACTED_PLACEHOLDER, REDACTION_POLICY_VERSION, SECRET_PATTERNS, SECRET
 export { isEmptyAfterRedaction, redactText } from "./redactText.js";
 export type { RedactTextResult, RedactionSpan } from "./types.js";
 export { applySpans, collectSpans, distanceBetweenRanges, hasKeyword, mergeSpans, runPatternMatch, } from "./utils.js";
-//# sourceMappingURL=index.d.ts.map

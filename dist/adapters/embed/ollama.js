@@ -28,4 +28,3 @@ export function createOllamaEmbedder(opts) {
         },
     };
 }
-//# sourceMappingURL=ollama.js.map

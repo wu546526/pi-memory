@@ -28,6 +28,15 @@ describe("createCliLog", () => {
     expect(spy.mock.calls[0]?.[0]).toContain("done");
     spy.mockRestore();
   });
+
+  it("timestamps error lines so err.log can be windowed", () => {
+    const spy = vi.spyOn(console, "error").mockImplementation(() => {});
+    createCliLog({ verbose: true }).error("drain failed");
+    const line = String(spy.mock.calls[0]?.[0]);
+    // 本地时间戳前缀 YYYY-MM-DD HH:MM:SS
+    expect(line).toMatch(/\[\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}\] drain failed/);
+    spy.mockRestore();
+  });
 });
 
 describe("debugMemory", () => {

@@ -50,4 +50,3 @@ export const KNOWN_EMBED_DIMS = {
     "all-minilm": 384,
 };
 export const DEFAULT_HASH_EMBED_DIM = 768;
-//# sourceMappingURL=env.js.map

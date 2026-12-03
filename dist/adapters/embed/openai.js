@@ -27,4 +27,3 @@ export function createOpenAiEmbedder(opts) {
         },
     };
 }
-//# sourceMappingURL=openai.js.map

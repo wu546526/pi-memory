@@ -4,4 +4,3 @@ export declare const REDACTED_PLACEHOLDER = "[REDACTED]";
 export declare const SECRET_POLICY_VERSION = "4";
 /** Alias for debug metrics / future RedactionPolicy extraction. */
 export declare const REDACTION_POLICY_VERSION = "4";
-//# sourceMappingURL=constants.d.ts.map

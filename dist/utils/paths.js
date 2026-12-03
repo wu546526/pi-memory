@@ -58,4 +58,3 @@ export function mkdirOptions() {
     const mode = secureDirMode();
     return mode === undefined ? { recursive: true } : { recursive: true, mode };
 }
-//# sourceMappingURL=paths.js.map

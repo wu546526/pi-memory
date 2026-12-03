@@ -34,4 +34,3 @@ export function createReindexScheduler(opts) {
     }, opts.debounceMs ?? DEFAULT_REINDEX_DEBOUNCE_MS);
     return { schedule, runNow };
 }
-//# sourceMappingURL=reindexBridge.js.map

@@ -27,4 +27,3 @@ export async function handleReindex(requestId, ctx, documents = []) {
         index_generation: outcome.indexGeneration,
     };
 }
-//# sourceMappingURL=reindex.js.map

@@ -45,4 +45,3 @@ export default function piMemoryExtension(pi) {
     });
 }
 export { piMemoryExtension };
-//# sourceMappingURL=pi-extension.js.map

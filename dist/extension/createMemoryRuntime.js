@@ -203,4 +203,3 @@ class MemoryRuntimeImpl {
 export function createMemoryRuntime(opts) {
     return new MemoryRuntimeImpl(opts);
 }
-//# sourceMappingURL=createMemoryRuntime.js.map

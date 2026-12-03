@@ -9,4 +9,3 @@ export declare class MarkdownMemoryBackend {
     deleteAutoFile(path: string): Promise<void>;
     withMemoryLock<T>(fn: () => Promise<T>): Promise<T>;
 }
-//# sourceMappingURL=backend.d.ts.map

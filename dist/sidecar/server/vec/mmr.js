@@ -33,4 +33,3 @@ export function mmrSelect(queryEmbedding, candidates, limit, lambda = MMR_LAMBDA
 export function distanceToRelevance(distance) {
     return Math.max(0, Math.min(1, 1 - distance));
 }
-//# sourceMappingURL=mmr.js.map

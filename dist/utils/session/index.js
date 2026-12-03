@@ -6,4 +6,3 @@ export function isSubagentSession(ctx) {
     const header = ctx.sessionManager.getHeader();
     return readParentSession(header) !== undefined;
 }
-//# sourceMappingURL=index.js.map

@@ -26,4 +26,3 @@ export type RunConsolidateJobResult = {
     error: Error;
 };
 export declare function runConsolidateJob(opts: RunConsolidateJobOptions): Promise<RunConsolidateJobResult>;
-//# sourceMappingURL=runJob.d.ts.map

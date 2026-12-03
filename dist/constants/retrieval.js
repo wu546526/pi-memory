@@ -7,4 +7,3 @@ export const MIN_TOP_K = 1;
 export const MAX_TOP_K = 20;
 export const MIN_MMR_LAMBDA = 0;
 export const MAX_MMR_LAMBDA = 1;
-//# sourceMappingURL=retrieval.js.map

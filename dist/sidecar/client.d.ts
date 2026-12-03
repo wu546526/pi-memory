@@ -19,4 +19,3 @@ export type ReindexResult = Extract<SidecarResponse, {
     type: "reindex_ok";
 }>;
 export declare function reindex(socketPath: string, documents?: IndexDocument[]): Promise<ReindexResult>;
-//# sourceMappingURL=client.d.ts.map

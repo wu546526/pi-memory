@@ -22,5 +22,8 @@ export async function enqueueShutdownMetadata(
   agentDir: string,
   entry: ShutdownQueueEntry,
 ): Promise<void> {
+  // 空 sessionFile 的条目永远不会被 drain 处理（readShutdownQueueEntries 已过滤），
+  // 写入只会积累死行（2026-12-04 清点：历史死行 365 条）——源头拒绝。
+  if (!entry.sessionFile?.trim()) return;
   await appendText(shutdownQueuePath(agentDir), serializeJsonlFrame(entry));
 }

@@ -41,4 +41,3 @@ export function createStandaloneLlmClient(modelSpec, options = {}) {
         },
     };
 }
-//# sourceMappingURL=standalone.js.map

@@ -36,4 +36,3 @@ export async function warmSidecar(socketPath, options = {}) {
         total_ms: nowMs() - startedAt,
     });
 }
-//# sourceMappingURL=warmup.js.map

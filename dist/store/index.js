@@ -4,4 +4,3 @@ export { MarkdownMemoryBackend } from "./backend.js";
 export { getAgentPaths, resolveAgentDir } from "./paths.js";
 export * from "./types.js";
 export * from "../constants/memory.js";
-//# sourceMappingURL=index.js.map

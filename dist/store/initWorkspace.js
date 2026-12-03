@@ -31,4 +31,3 @@ export async function initializeMemoryWorkspace(agentDir) {
 export async function readMemoryTemplateExample(packageRoot) {
     return readText(joinPath(packageRoot, "templates", "MEMORY.md.example"));
 }
-//# sourceMappingURL=initWorkspace.js.map

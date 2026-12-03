@@ -12,4 +12,3 @@ declare class SidecarQueryCache {
 export declare const sidecarQueryCache: SidecarQueryCache;
 export declare function resetSidecarQueryCacheForTests(): void;
 export {};
-//# sourceMappingURL=queryCache.d.ts.map

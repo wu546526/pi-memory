@@ -19,4 +19,3 @@ function onSignal() {
 }
 process.on("SIGTERM", onSignal);
 process.on("SIGINT", onSignal);
-//# sourceMappingURL=process.js.map

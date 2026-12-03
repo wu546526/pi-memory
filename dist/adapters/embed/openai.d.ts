@@ -5,4 +5,3 @@ export declare function createOpenAiEmbedder(opts: {
     dim: number;
     timeoutMs: number;
 }): Embedder;
-//# sourceMappingURL=openai.d.ts.map

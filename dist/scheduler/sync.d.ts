@@ -34,4 +34,3 @@ export type SyncMaintenanceSchedulerOptions = {
  * Never throws — automatic callers (postinstall, session_start, init) treat failures as best-effort.
  */
 export declare function syncMaintenanceScheduler(opts?: SyncMaintenanceSchedulerOptions): Promise<SchedulerSyncResult>;
-//# sourceMappingURL=sync.d.ts.map

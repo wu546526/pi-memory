@@ -21,4 +21,3 @@ export const SECRET_PATTERNS = [
     ...llmPatterns,
     ...genericPatterns,
 ];
-//# sourceMappingURL=index.js.map

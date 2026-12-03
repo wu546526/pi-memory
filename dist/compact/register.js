@@ -44,4 +44,3 @@ export function registerCompactHandlers(pi, deps) {
         });
     });
 }
-//# sourceMappingURL=register.js.map

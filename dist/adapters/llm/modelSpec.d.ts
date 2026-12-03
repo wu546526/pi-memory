@@ -7,4 +7,3 @@ export type ModelSpec = {
 export declare function parseModelSpec(spec: string | undefined, defaultProvider?: string, defaultModelId?: string): ModelSpec;
 export declare function isOllamaModelSpec(spec: string | undefined): boolean;
 export { DEFAULT_HELPER_MODEL_SPEC };
-//# sourceMappingURL=modelSpec.d.ts.map

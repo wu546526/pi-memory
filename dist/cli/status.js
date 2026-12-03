@@ -11,4 +11,3 @@ export async function runStatusCommand(agentDir, log) {
     printMemoryStatus(report, log);
     return 0;
 }
-//# sourceMappingURL=status.js.map

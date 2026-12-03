@@ -78,4 +78,3 @@ export function getMemoryStatusWidgetStateForTest() {
 export function setMemoryStatusWidgetStateForTest(state) {
     memoryStatusWidgetState = state;
 }
-//# sourceMappingURL=status.js.map

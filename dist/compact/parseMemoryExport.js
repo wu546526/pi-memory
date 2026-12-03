@@ -60,4 +60,3 @@ export function hasMemoryExportSection(summary) {
 export function isKnownExportSection(name) {
     return MEMORY_SECTIONS.includes(name);
 }
-//# sourceMappingURL=parseMemoryExport.js.map
