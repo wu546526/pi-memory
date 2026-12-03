@@ -48,6 +48,12 @@ describe("computeDocumentsFingerprint", () => {
 });
 
 describe("handleReindex fingerprint skip", () => {
+  // Hash embedder (the default once PI_MEMORY_* is stripped by setup-env-isolation)
+  // yields cosine similarity below the 0.4 default min-relevance for short queries;
+  // this suite previously passed only because the host leaked an ollama embedder.
+  // It asserts data availability after a fingerprint skip, not retrieval quality.
+  process.env.PI_MEMORY_MIN_RELEVANCE = "0";
+
   let tmpDir: string;
   let dbPath: string;
 

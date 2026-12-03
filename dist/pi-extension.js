@@ -24,7 +24,12 @@ export default function piMemoryExtension(pi) {
         await runtime?.refreshLlm(ctx, pi);
     });
     pi.on("before_agent_start", async (event, ctx) => {
-        await runtime?.runBeforeAgentStart(event, ctx);
+        // Upstream event is a union now: only UserEvent carries `prompt`.
+        // runBeforeAgentStart consumes prompt only (returns early without one),
+        // so narrow here instead of loosening the runtime signature.
+        if ("prompt" in event) {
+            await runtime?.runBeforeAgentStart(event, ctx);
+        }
     });
     pi.on("context", async (event, ctx) => {
         return runtime?.runContext(event, ctx);

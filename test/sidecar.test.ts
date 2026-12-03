@@ -14,13 +14,18 @@ describe("sidecar IPC", () => {
   let dbPath: string;
 
   beforeAll(() => {
-    execSync("pnpm exec tsc", { cwd: join(import.meta.dirname, ".."), stdio: "inherit" });
+    // Local tsc from devDependencies — do not require pnpm (npm installs work too).
+    execSync("npx --no-install tsc -p tsconfig.dist.json", {
+      cwd: join(import.meta.dirname, ".."),
+      stdio: "inherit",
+    });
     tmpDir = mkdtempSync(join(tmpdir(), "pi-memory-sidecar-"));
     socketPath = join(tmpDir, "memory.sock");
     dbPath = join(tmpDir, "memory.db");
   });
 
   afterAll(async () => {
+    if (!tmpDir) return; // beforeAll failed (compile error) — nothing to clean up
     await stopSidecar();
     rmSync(tmpDir, { recursive: true, force: true });
   });
