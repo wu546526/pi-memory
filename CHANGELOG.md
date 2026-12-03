@@ -1,5 +1,29 @@
 # @chendpoc/pi-memory
 
+## 0.3.4
+
+### Patch Changes
+
+- [`b31866d`](https://github.com/wu546526/pi-memory/commit/b31866d7961d85dbf806e2ae5e32ef09193af9cf) - Timestamp `error()` log lines and reject dead shutdown-queue rows at enqueue time.
+
+  `cli/log.ts` `error()` now prefixes each line with a local `YYYY-MM-DD HH:MM:SS` timestamp, so `maintenance.err.log` can be windowed by log-scrapers instead of being matched cumulatively (historical errors were permanently counted and re-triggered false-positive alerts on every cooldown reset — see the 2026-12-04 drain-shutdown-queue observation case).
+
+  `enqueueShutdownMetadata` now skips entries with an empty/blank `sessionFile`: the drain reader already filtered them, but rows were still appended, accumulating dead lines that can never be processed (365 found on 2026-12-04).
+
+- [`1e89df9`](https://github.com/wu546526/pi-memory/commit/1e89df9c7e0a2caefe7118b863e6a561b8690f52) - Fix typecheck failure and make the test suite hermetic.
+
+  - `pi-extension.ts`: narrow `before_agent_start` to events carrying `prompt` — upstream pi made the event a union (`BeforeAgentStartUserEvent | BeforeAgentStartCustomEvent`) and the old `{ prompt?: unknown }` signature no longer accepts it, breaking `npm run typecheck` (#1).
+  - New `test/setup-env-isolation.ts` vitest setup strips host `PI_MEMORY_*` env vars: three tests (scheduler ×2, status ×1) failed on machines running pi-memory with real runtime config in the shell (skip-scheduler-sync, embedder, embed-dim leak) — they now test library defaults (#2).
+  - `reindexFingerprint.test.ts` pins `PI_MEMORY_MIN_RELEVANCE=0`: it asserts data availability after a fingerprint skip, not retrieval quality, and only passed before because the host leaked an ollama embedder.
+  - `sidecar.test.ts` no longer requires pnpm (uses local `npx --no-install tsc`) and its `afterAll` tolerates a failed `beforeAll`; the suite now actually runs on npm installs.
+  - `.changeset/config.json` changelog repo corrected to `wu546526/pi-memory`.
+
+- [`50c2656`](https://github.com/wu546526/pi-memory/commit/50c265675b48c4810de533ad145514efc15e0977) - Skip re-embedding unchanged memory files on reindex, and stop blocking session startup on the initial reindex.
+
+  Sidecar `reindex` now computes a content fingerprint (sha256 over sorted chunk ids + contents + embedder identity) and short-circuits when it matches the last full reindex, returning `skipped: "fingerprint_match"` instead of re-embedding every chunk. The first `runNow()` in `bootstrapSidecar` is fire-and-forget so `session_start` no longer waits on a full re-embed; preflight already falls back to MEMORY.md while the index rebuilds.
+
+  Measured with a 128-chunk memory file and the ollama `bge-m3` embedder: repeated reindex calls went from ~7.3-7.8s each to ~2ms, and session startup cost attributable to pi-memory dropped by roughly 7s per attach / new chat.
+
 ## 0.3.3
 
 ### Patch Changes
