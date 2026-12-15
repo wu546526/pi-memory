@@ -12,6 +12,7 @@ export type PiMemoryEnv = {
     openaiCompatBaseUrl?: string;
     openaiCompatModel?: string;
     openaiCompatApiKey?: string;
+    openaiCompatMaxTokens?: number;
     embedDimOverride?: number;
     httpTimeoutMs: number;
     preflightBudgetMs: number;

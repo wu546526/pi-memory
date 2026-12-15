@@ -11,6 +11,7 @@ export type MemorySection = (typeof MEMORY_SECTIONS)[number];
 export declare const DEFAULT_MAX_LINES = 150;
 /** Max chars for MEMORY.md fallback injection in preflight. */
 export declare const DEFAULT_FALLBACK_MAX_CHARS = 8000;
+export declare const DEFAULT_MAIN_MAX_CHARS = 7500;
 /** Consolidate triggers (OR). */
 export declare const CONSOLIDATE_OVERFLOW_FILE_THRESHOLD = 12;
 export declare const CONSOLIDATE_GC_INTERVAL_DAYS = 7;

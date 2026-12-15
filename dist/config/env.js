@@ -23,6 +23,9 @@ export function readPiMemoryEnv(env = process.env) {
         openaiCompatBaseUrl: env[ENV_KEYS.OPENAI_COMPAT_BASE_URL]?.trim() || undefined,
         openaiCompatModel: env[ENV_KEYS.OPENAI_COMPAT_MODEL]?.trim() || undefined,
         openaiCompatApiKey: env[ENV_KEYS.OPENAI_COMPAT_API_KEY]?.trim() || undefined,
+        openaiCompatMaxTokens: Number.isFinite(Number.parseInt(env[ENV_KEYS.OPENAI_COMPAT_MAX_TOKENS] ?? "", 10))
+            ? Number.parseInt(env[ENV_KEYS.OPENAI_COMPAT_MAX_TOKENS] ?? "", 10)
+            : undefined,
         embedDimOverride: Number.isFinite(embedDimOverride) ? embedDimOverride : undefined,
         httpTimeoutMs: Number.parseInt(env[ENV_KEYS.HTTP_TIMEOUT_MS] ?? String(DEFAULT_HTTP_TIMEOUT_MS), 10),
         preflightBudgetMs: resolvePreflightBudget(Number.parseInt(env[ENV_KEYS.PREFLIGHT_BUDGET_MS] ??

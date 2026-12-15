@@ -13,4 +13,5 @@ export type OpenAICompatLlmConfig = {
   model: string;
   apiKey?: string;
   timeoutMs?: number;
+  maxTokens?: number;
 };

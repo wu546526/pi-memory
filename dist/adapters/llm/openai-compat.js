@@ -1,9 +1,10 @@
 import { DEFAULT_LLM_COMPAT_TIMEOUT_MS } from "../../constants/timing.js";
 import { postJson } from "../http.js";
-export async function openaiCompatHealthCheck(baseUrl) {
+export async function openaiCompatHealthCheck(baseUrl, apiKey) {
     try {
         const url = new URL("/v1/models", baseUrl);
-        const res = await fetch(url, { signal: AbortSignal.timeout(3_000) });
+        const headers = apiKey ? { Authorization: `Bearer ${apiKey}` } : undefined;
+        const res = await fetch(url, { signal: AbortSignal.timeout(3_000), headers });
         return res.ok;
     }
     catch {
@@ -18,7 +19,7 @@ export function createOpenAICompatLlmClient(cfg) {
             const resp = await postJson(`${baseUrl}/v1/chat/completions`, {
                 model: cfg.model,
                 messages: [{ role: "user", content: prompt }],
-                max_tokens: 1024,
+                max_tokens: cfg.maxTokens ?? 1024,
             }, {
                 timeoutMs,
                 signal,

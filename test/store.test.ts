@@ -125,3 +125,45 @@ describe("MemoryStore constants", () => {
     expect(DEFAULT_MAX_LINES).toBe(150);
   });
 });
+
+describe("D 瘦身：短 id 与日期 ts（2026-12-15）", () => {
+  let tmpDir: string;
+  afterEach(() => {
+    rmSync(tmpDir, { recursive: true, force: true });
+  });
+
+  it("新条目 id 为 {yyMMDD}{seq2} 且 ts 为日期格式", async () => {
+    tmpDir = mkdtempSync(join(tmpdir(), "pi-memory-shortid-"));
+    const store = createMemoryStore({ agentDir: tmpDir });
+    await store.ensureInitialized();
+
+    await store.append({ section: "Conventions", content: "D 短 id 第一条" });
+    await store.append({ section: "Conventions", content: "D 短 id 第二条" });
+
+    const entries = await store.listEntries();
+    const mine = entries.filter((e) => e.content.includes("D 短 id"));
+    expect(mine).toHaveLength(2);
+    const now = new Date();
+    const pfx =
+      String(now.getFullYear() % 100).padStart(2, "0") +
+      String(now.getMonth() + 1).padStart(2, "0") +
+      String(now.getDate()).padStart(2, "0");
+    expect(mine[0]?.id).toMatch(new RegExp("^" + pfx + "\\d{1,2}$"));
+    expect(mine[1]?.id).toMatch(new RegExp("^" + pfx + "\\d{1,2}$"));
+    expect(mine[0]?.id).not.toBe(mine[1]?.id); // seq 递增唯一
+    expect(mine[0]?.timestamp).toMatch(/^\d{4}-\d{2}-\d{2}$/); // ts 只留日期
+  });
+
+  it("meta 行格式为短形态（省字符）", async () => {
+    tmpDir = mkdtempSync(join(tmpdir(), "pi-memory-meta-"));
+    const store = createMemoryStore({ agentDir: tmpDir });
+    await store.ensureInitialized();
+    await store.append({ section: "Findings", content: "meta 形态验证" });
+    const raw = await store.readRaw();
+    const line = raw.split("\n").find((l) => l.includes("meta 形态验证")) ?? "";
+    // 短 id(10) + 日期 ts(10)：meta 总长 < 40
+    const meta = line.match(/<!--.*-->/)?.[0] ?? "";
+    expect(meta.length).toBeLessThan(40);
+    expect(meta).toMatch(/^<!-- id:\d{8}(?:\d{2}|[0-9a-f]{4})? ts:\d{4}-\d{2}-\d{2} -->$/);
+  });
+});

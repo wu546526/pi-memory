@@ -13,6 +13,8 @@ export declare function parseTime(input: TimeInput): Dayjs;
 export declare function formatTimestamp(input?: TimeInput): string;
 /** Local calendar date (e.g. auto-YYYY-MM-DD-*.md). */
 export declare function formatLocalDate(input?: TimeInput): string;
+/** Local calendar date for entry meta ts (D 瘦身 2026-12-15: ts 只留日期). */
+export declare function formatDate(input?: TimeInput): string;
 /** Fallback timestamp when entry metadata is missing. */
 export declare function epochTimestamp(): string;
 /** Whole calendar days from `from` until `to` (local; default `to` = now). */

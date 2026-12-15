@@ -33,6 +33,12 @@ export function formatLocalDate(input?: TimeInput): string {
   return t.format("YYYY-MM-DD");
 }
 
+/** Local calendar date for entry meta ts (D 瘦身 2026-12-15: ts 只留日期). */
+export function formatDate(input?: TimeInput): string {
+  const t = input === undefined ? dayjs() : parseTime(input);
+  return t.format("YYYY-MM-DD");
+}
+
 /** Fallback timestamp when entry metadata is missing. */
 export function epochTimestamp(): string {
   return formatTimestamp(0);

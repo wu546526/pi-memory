@@ -7,10 +7,11 @@ type ChatCompletionResponse = {
   error?: { message?: string };
 };
 
-export async function openaiCompatHealthCheck(baseUrl: string): Promise<boolean> {
+export async function openaiCompatHealthCheck(baseUrl: string, apiKey?: string): Promise<boolean> {
   try {
     const url = new URL("/v1/models", baseUrl);
-    const res = await fetch(url, { signal: AbortSignal.timeout(3_000) });
+    const headers = apiKey ? { Authorization: `Bearer ${apiKey}` } : undefined;
+    const res = await fetch(url, { signal: AbortSignal.timeout(3_000), headers });
     return res.ok;
   } catch {
     return false;
@@ -28,7 +29,7 @@ export function createOpenAICompatLlmClient(cfg: OpenAICompatLlmConfig): LlmClie
         {
           model: cfg.model,
           messages: [{ role: "user", content: prompt }],
-          max_tokens: 1024,
+          max_tokens: cfg.maxTokens ?? 1024,
         },
         {
           timeoutMs,

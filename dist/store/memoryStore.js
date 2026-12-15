@@ -1,4 +1,5 @@
 import { randomBytes } from "node:crypto";
+import { readFileSync } from "node:fs";
 import { CONSOLIDATE_GC_INTERVAL_DAYS, CONSOLIDATE_OVERFLOW_FILE_THRESHOLD, DEFAULT_FALLBACK_MAX_CHARS, DEFAULT_MAX_LINES, DEFAULT_MEMORY_FILE, AUTO_FILE_PREFIX, } from "../constants/memory.js";
 import { readChunkingConfig } from "../config/chunking.js";
 import { initializeMemoryWorkspace } from "./initWorkspace.js";
@@ -257,8 +258,35 @@ export class MemoryStore {
     async readResolvedUnlocked() {
         return collectResolvedEntries(this.collectResolvedOpts());
     }
+    /**
+     * D 瘦身（2026-12-15）：id 压缩为 {yyMMDD}{seq2}（10 字符，原 12 hex）。
+     * 同日序号超 99 回退 randomBytes hex，保证唯一性。seq 由当日已存 id 推导。
+     */
+    shortIdSeq = 0;
     newEntryId() {
-        return randomBytes(6).toString("hex");
+        const now = new Date();
+        const yy = String(now.getFullYear() % 100).padStart(2, "0");
+        const mm = String(now.getMonth() + 1).padStart(2, "0");
+        const dd = String(now.getDate()).padStart(2, "0");
+        const prefix = yy + mm + dd;
+        const used = new Set();
+        try {
+            const raw = readFileSync(this.paths.memoryFile, "utf8");
+            for (const m of raw.matchAll(/id:(\d{8})(\d{2})\b/g)) {
+                if (m[1] === prefix)
+                    used.add(m[2]);
+            }
+        }
+        catch { /* 文件不可读时退回 monotonic */ }
+        for (let i = this.shortIdSeq + 1; i <= 99; i++) {
+            const s = String(i).padStart(2, "0");
+            if (!used.has(s)) {
+                this.shortIdSeq = i;
+                return prefix + s;
+            }
+        }
+        this.shortIdSeq = 0;
+        return prefix + randomBytes(3).toString("hex"); // 同日超 99：回退 hex 后缀
     }
     newAutoFilePath() {
         const date = formatLocalDate();

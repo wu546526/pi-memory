@@ -14,13 +14,14 @@ export async function createLlmClient(options = {}) {
             return fromRegistry;
     }
     if (env.openaiCompatBaseUrl && env.openaiCompatModel) {
-        const ok = await openaiCompatHealthCheck(env.openaiCompatBaseUrl);
+        const ok = await openaiCompatHealthCheck(env.openaiCompatBaseUrl, env.openaiCompatApiKey);
         if (ok) {
             return createOpenAICompatLlmClient({
                 baseUrl: env.openaiCompatBaseUrl,
                 model: env.openaiCompatModel,
                 apiKey: env.openaiCompatApiKey,
                 timeoutMs: env.httpTimeoutMs,
+                maxTokens: env.openaiCompatMaxTokens,
             });
         }
     }

@@ -17,6 +17,10 @@ export const DEFAULT_MAX_LINES = 150;
 /** Max chars for MEMORY.md fallback injection in preflight. */
 export const DEFAULT_FALLBACK_MAX_CHARS = 8_000;
 
+// charcap: memory-write char-gate (pi local patch 2026-12-15)
+// 写入门槛对齐注入口径：8000 注入截断，留 500 余量给 overflow 指针回写（+30 字符/次）。
+export const DEFAULT_MAIN_MAX_CHARS = 7_500;
+
 /** Consolidate triggers (OR). */
 export const CONSOLIDATE_OVERFLOW_FILE_THRESHOLD = 12;
 export const CONSOLIDATE_GC_INTERVAL_DAYS = 7;

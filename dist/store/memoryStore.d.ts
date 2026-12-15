@@ -47,6 +47,11 @@ export declare class MemoryStore implements ConsolidateStoreAccess {
     onSyncToSidecar(listener: () => void): () => void;
     onConsolidateCheck(listener: () => void): () => void;
     private readResolvedUnlocked;
+    /**
+     * D 瘦身（2026-12-15）：id 压缩为 {yyMMDD}{seq2}（10 字符，原 12 hex）。
+     * 同日序号超 99 回退 randomBytes hex，保证唯一性。seq 由当日已存 id 推导。
+     */
+    private shortIdSeq;
     private newEntryId;
     private newAutoFilePath;
     private readGcTimestamp;

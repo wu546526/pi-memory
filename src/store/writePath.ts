@@ -1,9 +1,10 @@
 import { isEmptyAfterRedaction, redactText } from "../redaction/redactText.js";
 import { pathBasename } from "../utils/fs.js";
 import { debugMemory } from "../utils/debugLog.js";
-import { formatTimestamp } from "../utils/time.js";
+import { formatDate } from "../utils/time.js";
 import type { MarkdownMemoryBackend } from "./backend.js";
 import { countLines, formatEntryLine, formatSectionHeader } from "./markdown/format.js";
+import { DEFAULT_MAIN_MAX_CHARS } from "../constants/memory.js";
 import { insertEntryIntoMarkdown } from "./markdown/insert.js";
 import type { ParsedEntry, ResolvedMemory, StoreMemoryEntry } from "./types.js";
 import { MEMORY_SECTIONS } from "./types.js";
@@ -22,7 +23,7 @@ export function normalizeEntry(entry: StoreMemoryEntry, createId: () => string):
   return {
     ...entry,
     id: entry.id || createId(),
-    timestamp: entry.timestamp || formatTimestamp(),
+    timestamp: entry.timestamp || formatDate(), // D 瘦身：ts 只留日期（2026-12-15）
   };
 }
 
@@ -77,6 +78,12 @@ export async function tryAppendUnlocked(
 /** Physical write only; entry must already pass prepareEntryForWrite. */
 export async function appendOneUnlocked(deps: WritePathDeps, entry: StoreMemoryEntry): Promise<void> {
   const main = await deps.backend.readText(deps.memoryFile);
+  // charcap: memory-write char-gate (pi local patch 2026-12-15)
+  // 注入端按 8000 字符截断（readForFallback），行数闸防不住中文条目 → 加字符闸。
+  if (main.length + formatEntryLine(entry).length > DEFAULT_MAIN_MAX_CHARS) {
+    await appendToOverflowUnlocked(deps, entry, main);
+    return;
+  }
   if (countLines(main) >= deps.maxLines) {
     await appendToOverflowUnlocked(deps, entry, main);
     return;

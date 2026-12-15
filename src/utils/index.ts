@@ -49,6 +49,7 @@ export { debugMemory, isMemoryDebugEnabled } from "./debugLog.js";
 export {
   daysSince,
   epochTimestamp,
+  formatDate,
   formatLocalDate,
   formatTimestamp,
   now,
